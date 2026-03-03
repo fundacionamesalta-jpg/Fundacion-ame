@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundación A.M.E.</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            color: #333; 
+            /* Tu imagen de fondo de rompecabezas */
+            background-image: url('Imagenes/fondo_rompecabezas.jpg'); 
+            background-repeat: repeat; 
+            background-attachment: fixed;
+            background-size: 300px;
+        }
+        
+        /* HEADER TRASLÚCIDO */
+        header { 
+            background: rgba(255, 222, 33, 0.8); /* Amarillo transparente */
+            color: #ef3620; 
+            padding: 2.5rem 1rem; 
+            text-align: center; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* LOGO NORMAL (con el nombre de archivo corregido) */
+        .logo-header {
+            max-width: 280px; 
+            height: auto;
+            margin-bottom: 15px;
+            /* Quitamos cualquier filtro para que se vea normal */
+        }
+        
+        .container { 
+            width: 90%; 
+            max-width: 900px; 
+            margin: auto; 
+            padding: 20px; 
+        }
+        
+        .card { 
+            background: rgba(255, 255, 255, 0.94); 
+            padding: 30px; 
+            margin-bottom: 30px; 
+            border-radius: 20px; 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+        }
+
+        h2 { color: #ef3620; border-bottom: 3px solid #FFDE21; padding-bottom: 10px; }
+
+        .actividades-list { list-style: none; padding: 0; }
+        .actividades-list li { margin-bottom: 12px; padding-left: 10px; border-left: 5px solid #ef3620; }
+
+        .contact-wrapper { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 20px; }
+        .btn-custom {
+            text-decoration: none; color: white; font-weight: bold; padding: 15px 25px;
+            border-radius: 50px; transition: 0.3s; min-width: 180px; text-align: center;
+        }
+        .ws-btn { background: #25d366; }
+        .ig-btn { background: #e1306c; }
+        .em-btn { background: #ef3620; }
+
+        .cbu-box { 
+            background: #fffbe6; border: 2px dashed #ef3620; padding: 20px; 
+            border-radius: 15px; text-align: center; font-family: monospace;
+        }
+        
+        footer { 
+            text-align: center; padding: 25px; 
+            background: rgba(255, 222, 33, 0.8); 
+            color: #ef3620; font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Imagenes/logo.ame.png" alt="Logo Fundación A.M.E." class="logo-header">
+    <h1>Fundación A.M.E.</h1>
+    <p><strong>Amor, Motivación y Empatía</strong></p>
+</header>
+
+<div class="container">
+    <section class="card">
+        <h2>Sobre Nosotros</h2>
+        <p>Iniciativa diseñada para transformar la calidad de vida de personas con Trastorno en el neurodesarrollo bajo el estandarte de la Dignidad Humana.</p>
+    </section>
+
+    <section class="card">
+        <h2>Actividades principales</h2>
+        <ul class="actividades-list">
+            <li><strong>1.</strong> Puesta en funcionamiento de un espacio físico inclusivo para atención interdisciplinaria.</li>
+            <li><strong>2.</strong> Implementación de controles médicos especializados y seguimiento integral.</li>
+            <li><strong>3.</strong> Acompañamiento psicológico y social a familias y cuidadores.</li>
+            <li><strong>4.</strong> Asistencia y orientación jurídica para el acceso a prestaciones.</li>
+            <li><strong>5.</strong> Articulación con escuelas para trayectorias educativas inclusivas.</li>
+            <li><strong>6.</strong> Talleres de sensibilización comunitaria sobre diversidad e inclusión.</li>
+            <li><strong>7.</strong> Diseño e implementación de una Política Institucional de Protección de la Infancia.</li>
+        </ul>
+    </section>
+
+    <section class="card" style="text-align: center;">
+        <h2>Donaciones</h2>
+        <div class="cbu-box">
+            <strong>CBU:</strong> 2850127330094253585361<br>
+            <strong>Titular:</strong> Fundación A.M.E.
+        </div>
+    </section>
+
+    <section class="card" style="text-align: center;">
+        <h2>Contacto</h2>
+        <div class="contact-wrapper">
+            <a href="https://wa.me/5493876048846" class="btn-custom ws-btn">WhatsApp</a>
+            <a href="https://www.instagram.com/fundacion.ame" class="btn-custom ig-btn">Instagram</a>
+            <a href="mailto:fundacion.ame.salta@gmail.com" class="btn-custom em-btn">Email</a>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Fundación A.M.E.(Amor, Motivacion, Empatia)</p>
+	                     <p>C.U.I.T 30-71928652-2</p>
+	<p>direccion: Portugal N° 2367 Salta, Argentina</p>
+</footer>
+
+</body>
+</html>
